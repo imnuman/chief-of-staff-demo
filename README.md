@@ -1,5 +1,7 @@
 # Chief of Staff: a multi-agent assistant on Telegram (sandbox demo)
 
+[![tests](https://github.com/imnuman/chief-of-staff-demo/actions/workflows/tests.yml/badge.svg)](https://github.com/imnuman/chief-of-staff-demo/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue)
+
 An executive assistant built with the **Claude Agent SDK** and **MCP**. An orchestrator agent takes requests by Telegram text or voice note and hands them to specialist sub-agents for the inbox and calendar, the ERP, and briefings. **Nothing is sent or booked until the owner taps Approve.**
 
 > **Sandbox:** the mailbox, calendar and Odoo data in `cos/sandbox/data.json` belong to a fictional private equity firm. In a real deployment, `cos/sandbox_store.py` is replaced by Microsoft Graph and Odoo JSON-RPC adapters behind the same methods. The agents, tools, policy and bot stay the same.
