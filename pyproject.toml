@@ -1,0 +1,34 @@
+[project]
+name = "chief-of-staff-demo"
+version = "0.1.0"
+description = "Sandbox demo: a Claude Agent SDK Chief of Staff with sub-agents, MCP tools and Telegram approvals"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+  "claude-agent-sdk>=0.2.202",
+  "python-telegram-bot[job-queue]>=22.0",
+  "faster-whisper>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-asyncio", "pytest-cov"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+
+[tool.coverage.run]
+source = ["cos"]
+omit = ["cos/__main__.py"]
+
+[tool.ruff]
+line-length = 140
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "S", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S105", "S106"]  # asserts and fake credentials are expected in tests

@@ -1,0 +1,27 @@
+{
+  "_note": "SANDBOX DATA. A fictional private equity firm. Every person, company and amount is invented for the demo.",
+  "owner": {"name": "Amara Okafor", "title": "Managing Partner, Baobab Ridge Capital (fictional)", "timezone": "Europe/Lisbon"},
+  "mail": [
+    {"id": "m-101", "from": "Tunde Adeyemi <tunde@kolanut-ventures.example>", "subject": "Fund III LP commitment: side letter questions", "received": "2026-12-22T07:12:00Z", "unread": true,
+     "body": "Amara, our IC approved the USD 15m commitment to Fund III subject to two side-letter points: MFN on management fees and an ESG reporting annex. Could we discuss this week? Thursday morning works for me."},
+    {"id": "m-102", "from": "Ines Carvalho <ines@baobabridge.example>", "subject": "Draft IC memo: Savanna Cold Chain", "received": "2026-12-22T06:40:00Z", "unread": true,
+     "body": "Attached is the draft IC memo for Savanna Cold Chain (Nairobi). Key open item: the working capital adjustment. I need your comments before Friday's IC."},
+    {"id": "m-103", "from": "Newsletter <digest@market-wire.example>", "subject": "Weekly emerging-markets digest", "received": "2026-12-22T05:00:00Z", "unread": true,
+     "body": "This week: frontier-market FX outlook, three fintech rounds in West Africa, and a regional infrastructure fund close."},
+    {"id": "m-104", "from": "Karim Benali <karim@atlas-legal.example>", "subject": "SPA signing: Harmattan Logistics", "received": "2026-12-21T18:05:00Z", "unread": true,
+     "body": "The SPA for Harmattan Logistics is agreed. We need your signature on the signing pages by Wednesday 17:00 Lisbon time so closing stays on schedule."},
+    {"id": "m-105", "from": "Grace Mensah <grace@baobabridge.example>", "subject": "Re: Q4 portfolio review deck", "received": "2026-12-21T16:20:00Z", "unread": false,
+     "body": "Deck is updated with Q4 numbers. No action needed unless you want changes."}
+  ],
+  "calendar": [
+    {"id": "c-201", "title": "Portfolio ops weekly", "start": "2026-12-23T09:00:00Z", "end": "2026-12-23T10:00:00Z"},
+    {"id": "c-202", "title": "IC: Savanna Cold Chain", "start": "2026-12-26T10:00:00Z", "end": "2026-12-26T12:00:00Z"},
+    {"id": "c-203", "title": "Lunch with co-investor (Lisbon)", "start": "2026-12-24T12:30:00Z", "end": "2026-12-24T14:00:00Z"}
+  ],
+  "odoo": [
+    {"id": "od-301", "model": "approval.request", "name": "Capital call notice, Fund II #14", "amount": "USD 4,200,000", "requested_by": "Finance", "state": "waiting_on_you", "due": "2026-12-23"},
+    {"id": "od-302", "model": "approval.request", "name": "Travel: Nairobi site visit (3 people)", "amount": "EUR 6,850", "requested_by": "Deal team", "state": "waiting_on_you", "due": "2026-12-27"},
+    {"id": "od-303", "model": "project.task", "name": "Sign off Harmattan Logistics 100-day plan", "amount": null, "requested_by": "Portfolio ops", "state": "waiting_on_you", "due": "2026-12-30"},
+    {"id": "od-304", "model": "project.task", "name": "Update LP quarterly report template", "amount": null, "requested_by": "IR", "state": "in_progress", "due": "2027-01-10"}
+  ]
+}
